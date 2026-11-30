@@ -185,6 +185,7 @@ SQL concepts implemented:
 ## 10. Power BI Dashboards
 
 ### Dashboard 1 – Portfolio Overview
+![Portfolio Overview](./01_Portfolio_Overview.png)
 
 - Portfolio KPI Cards
 - Repayment Status Distribution
@@ -194,6 +195,8 @@ SQL concepts implemented:
 
 ### Dashboard 2 – Customer & Risk Analysis
 
+![Customer Risk Analysis](./02_Customer_Risk_Analysis.png)
+
 - Age Group Analysis
 - Education Analysis
 - Credit Group Analysis
@@ -202,6 +205,8 @@ SQL concepts implemented:
 - Difficulty Associated Credit
 
 ### Dashboard 3 – ML Model Performance
+
+![ML Model Performance](./03_ML_Model_Performance.png) 
 
 - Machine Learning Evaluation KPIs
 - Confusion Matrix
